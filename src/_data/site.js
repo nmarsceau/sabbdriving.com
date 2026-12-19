@@ -9,6 +9,6 @@ module.exports = {
     { href: "/testimonials/", label: "Testimonials" },
     { href: "/resources/", label: "Resources" },
     { href: "/pictures/", label: "Pictures" },
-    { href: "/contact/", label: "Contact" }
+    //{ href: "/contact/", label: "Contact" }
   ]
 };
