@@ -203,7 +203,6 @@ article > footer {
 }
 
 @media screen and (min-width: 1000px) {
-	/* TODO: better naming? */
 	.homepage-column-container {
 		display: flex;
 	}
